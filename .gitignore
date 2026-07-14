@@ -1,0 +1,13 @@
+# Local playwright session data
+sessao_playwright/
+
+# Compiled python files
+__pycache__/
+*.pyc
+
+# Excel files generated
+*.xlsx
+~$*.xlsx
+
+# Environment variables
+.env
